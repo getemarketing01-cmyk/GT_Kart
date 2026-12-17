@@ -73,8 +73,8 @@ p{margin:0}
 .status i.off{background:#8a8c90;box-shadow:none}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.15) 55%,rgba(10,11,12,.92) 100%)}
 .hero .copy{position:absolute;inset:auto 0 0;padding-bottom:clamp(40px,8vh,88px)}
-.hero h1{font-size:clamp(56px,9vw,150px);line-height:.9;font-weight:800;text-transform:uppercase;max-width:11ch}
-.hero h1 span{display:block;overflow:hidden}
+.hero h1{font-size:clamp(52px,8vw,128px);line-height:.9;font-weight:800;text-transform:uppercase;max-width:11ch}
+.hero h1 span{display:block;overflow:hidden;white-space:nowrap}
 .hero h1 span i{display:block;font-style:normal;transform:translateY(105%)}
 .hero h1 .o{color:var(--or)}
 .hero .sub{display:flex;flex-direction:column;align-items:flex-start;gap:22px;margin-top:28px}
@@ -507,7 +507,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
   </div>
 </footer>
 
-<div class="kart" id="kart" aria-hidden="true"><img class="kt" src="kart-top.webp" alt="" width="80" height="92"><img class="k3" src="kart-hero.webp" alt="" width="1400" height="736"></div>
+<div class="kart" id="kart" aria-hidden="true"><img class="kt" src="kart-top.webp" alt="" width="80" height="92"><img class="k3" src="kart-hero.webp" onerror="this.onerror=null;this.src='kart-34.webp'" alt="" width="1400" height="736"></div>
 <a class="fab" id="fab" data-wa="Olá! Gostaria de fazer uma reserva no GT Kart Racing Park!" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
 
 <script src="three.min.js"></script>
@@ -974,7 +974,7 @@ function initThree() {
 
       // camera: slow 3/4 orbit (Apple-Maps-like) -> exact zenital frame
       const o = sstep(0, .58, p);
-      const fit = port ? Math.min(2.2, .78 / cam.aspect) : 1;
+      const fit = port ? Math.min(2.7, 1.02 / cam.aspect) : 1;
       const ang = lerp(-.8, .25, o), rad = lerp(12.5, 9.2, o) * fit, hgt = lerp(9.5, 6.4, o) * fit;
       const z = sstep(.56, .74, p);
       camPos.set(Math.sin(ang) * rad, hgt, Math.cos(ang) * rad).lerp(v.set(0, topH, .0001), z);

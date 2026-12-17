@@ -156,7 +156,7 @@ p{margin:0}
 @media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}.precos .head{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
 
 /* recordes */
-.recs{padding:clamp(80px,11vw,140px) 0;background:linear-gradient(180deg,var(--asf) 0%,rgba(15,16,18,.78) 30%,rgba(15,16,18,.9) 100%),url(m/painel-led.webp) center/cover no-repeat var(--asf);position:relative;overflow:hidden}
+.recs{padding:clamp(80px,11vw,140px) 0;background:linear-gradient(180deg,var(--asf) 0%,rgba(15,16,18,.78) 30%,rgba(15,16,18,.9) 100%),url(painel-led.webp) center/cover no-repeat var(--asf);position:relative;overflow:hidden}
 .recs .tbl{background:rgba(23,25,28,.92)}
 .recs .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
 .recs .head h2 span{color:var(--or)}
@@ -264,7 +264,7 @@ p{margin:0}
 @media(max-width:900px){.vgrid{grid-template-columns:minmax(0,1fr)}}
 
 /* footer */
-footer{background:linear-gradient(180deg,var(--asf) 0%,rgba(15,16,18,.55) 45%,rgba(15,16,18,.92) 100%),url(m/pista-noite.webp) center 70%/cover no-repeat var(--asf);padding:clamp(120px,16vw,220px) 0 32px;overflow:hidden}
+footer{background:linear-gradient(180deg,var(--asf) 0%,rgba(15,16,18,.55) 45%,rgba(15,16,18,.92) 100%),url(pista-noite.webp) center 70%/cover no-repeat var(--asf);padding:clamp(120px,16vw,220px) 0 32px;overflow:hidden}
 footer .big{font:800 clamp(80px,22vw,320px)/.8 var(--disp);font-style:italic;letter-spacing:-.03em;white-space:nowrap;color:rgba(243,241,236,.9);user-select:none}
 footer .big i{color:var(--or);font-style:italic}
 footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:28px;color:var(--dim);font-size:14px}
@@ -332,8 +332,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <main>
 <section class="hero" id="topo">
   <div class="stage" id="heroStage">
-    <img class="poster" src="m/hero-poster.webp" alt="">
-    <video id="heroVid" src="m/hero.mp4" autoplay muted loop playsinline preload="auto" poster="m/hero-poster.webp" aria-hidden="true"></video>
+    <img class="poster" src="hero-poster.webp" alt="">
+    <video id="heroVid" src="hero.mp4" autoplay muted loop playsinline preload="auto" poster="hero-poster.webp" aria-hidden="true"></video>
     <div class="shade"></div>
     <div class="copy" id="heroCopy">
       <div class="wrap">
@@ -355,7 +355,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 <section class="pista" id="pista" aria-label="O traçado da pista">
   <div class="pin">
-    <div class="fallback" aria-hidden="true"><img id="fbImg" src="m/zenital.webp" alt=""></div>
+    <div class="fallback" aria-hidden="true"><img id="fbImg" src="zenital.webp" alt=""></div>
     <div class="vig"></div>
     <div class="hud" id="hud">
       <div class="prog"><i id="progBar"></i></div>
@@ -381,7 +381,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <div class="head">
       <div><h2 data-split>Preço por bateria</h2>
         <div class="pitbox" id="pitbox"><div class="slot"></div><div class="lbl"><b>Box</b><small>Seu kart está esperando</small></div></div></div>
-      <div class="rv"><p>Cada bateria tem tomada de tempo e corrida. Reserve com antecedência pelo WhatsApp, principalmente aos fins de semana.</p><div class="shotwrap"><img class="hshot" src="m/largada.webp" alt="Pilotos alinhados no grid recebendo a bandeirada" loading="lazy"></div></div>
+      <div class="rv"><p>Cada bateria tem tomada de tempo e corrida. Reserve com antecedência pelo WhatsApp, principalmente aos fins de semana.</p><div class="shotwrap"><img class="hshot" src="largada.webp" alt="Pilotos alinhados no grid recebendo a bandeirada" loading="lazy"></div></div>
     </div>
     <div class="grid3" id="cards">
       <article class="card rv">
@@ -480,7 +480,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
         </div>
       </div>
       <div class="contact">
-        <a class="mapcard rv" href="https://www.google.com/maps/search/?api=1&query=GT+Kart+Racing+Park+Inoa+Marica" target="_blank" rel="noopener"><img src="m/chegada.webp" alt="Vista aérea da entrada e do estacionamento do GT Kart" loading="lazy"><span>Abrir no mapa</span></a>
+        <a class="mapcard rv" href="https://www.google.com/maps/search/?api=1&query=GT+Kart+Racing+Park+Inoa+Marica" target="_blank" rel="noopener"><img src="chegada.webp" alt="Vista aérea da entrada e do estacionamento do GT Kart" loading="lazy"><span>Abrir no mapa</span></a>
         <p class="addr">Av. A, 249, Quadra 39, Lotes 5 e 6, Chácaras de Inoã, Maricá, RJ, 24940-880<small>Referência: entre uma rua antes da loja Tubarão Atacadão.</small></p>
         <dl>
           <dt>WhatsApp</dt><dd>(21) 96702-9887</dd>
@@ -507,13 +507,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
   </div>
 </footer>
 
-<div class="kart" id="kart" aria-hidden="true"><img class="kt" src="m/kart-top.webp" alt="" width="80" height="92"><img class="k3" src="m/kart-34.webp" alt="" width="1200" height="854"></div>
+<div class="kart" id="kart" aria-hidden="true"><img class="kt" src="kart-top.webp" alt="" width="80" height="92"><img class="k3" src="kart-34.webp" alt="" width="1200" height="854"></div>
 <a class="fab" id="fab" data-wa="Olá! Gostaria de fazer uma reserva no GT Kart Racing Park!" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
 
-<script src="vendor/three.min.js"></script>
-<script src="vendor/textures.js"></script>
-<script src="vendor/three-post.js"></script>
-<script src="vendor/lenis.min.js"></script>
+<script src="three.min.js"></script>
+<script src="textures.js"></script>
+<script src="three-post.js"></script>
+<script src="lenis.min.js"></script>
 <script>
 {
 const WA = '5521967029887';
@@ -566,17 +566,17 @@ document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa);
 /* ---------- render lists ---------- */
 $('#htrack').innerHTML = PANELS.map((p, i) => `
   <article class="panel${p.or ? ' or' : ''}">
-    <div class="ph"><img src="m/${p.img}.webp" alt="${p.n}" loading="lazy" data-par></div>
+    <div class="ph"><img src="${p.img}.webp" alt="${p.n}" loading="lazy" data-par></div>
     <div class="tx">
       <span class="n">${p.n}</span>
       <h3>${p.h}</h3>
       <p>${p.p}</p>
-      <div class="thumbs">${p.th.map(t => `<img src="m/${t}.webp" alt="" loading="lazy">`).join('')}</div>
+      <div class="thumbs">${p.th.map(t => `<img src="${t}.webp" alt="" loading="lazy">`).join('')}</div>
       <a class="btn${p.or ? ' dark' : ''}" href="${wa(p.wa)}" target="_blank" rel="noopener">Falar no WhatsApp</a>
     </div>
   </article>`).join('');
-$('#setRow').innerHTML = SETORES.map(([s, t]) => `<div class="setor rv"><img src="m/${s}.png" alt="" loading="lazy"><p>${t}</p></div>`).join('');
-$('#rail').innerHTML = EVENTOS.map(([i, d, h, p]) => `<article class="ev"><img src="m/${i}.webp" alt="${h}" loading="lazy"><div><small>${d}</small><h3>${h}</h3><p>${p}</p></div></article>`).join('');
+$('#setRow').innerHTML = SETORES.map(([s, t]) => `<div class="setor rv"><img src="${s}.png" alt="" loading="lazy"><p>${t}</p></div>`).join('');
+$('#rail').innerHTML = EVENTOS.map(([i, d, h, p]) => `<article class="ev"><img src="${i}.webp" alt="${h}" loading="lazy"><div><small>${d}</small><h3>${h}</h3><p>${p}</p></div></article>`).join('');
 const todayIdx = (new Date().getDay() + 6) % 7;
 $('#hours').innerHTML = `<div class="axis"><span></span><div><span>12h</span><span>15h</span><span>18h</span><span>21h</span><span>23h</span></div><span></span></div>` +
   HOURS.map(([d, h], i) => {
@@ -741,7 +741,7 @@ function initThree() {
   const cam = new THREE.PerspectiveCamera(36, 1, .05, 120);
   const aniso = renderer.capabilities.getMaxAnisotropy();
   const TX = window.GT_TEX || {};
-  const photo = new THREE.TextureLoader().load(TX.zen || 'm/zenital.webp'); photo.encoding = THREE.sRGBEncoding; photo.anisotropy = aniso;
+  const photo = new THREE.TextureLoader().load(TX.zen || 'zenital.webp'); photo.encoding = THREE.sRGBEncoding; photo.anisotropy = aniso;
   const PX = PW / W0;                                   // scene units per map pixel
   const P = (x, y, h = 0) => new THREE.Vector3((x / W0 - .5) * PW, h, (y / H0 - .5) * PH);
 
